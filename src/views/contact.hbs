@@ -1,0 +1,165 @@
+{{#> layout}}
+
+<section class="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-16">
+  <div class="container mx-auto px-4 text-center">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">Contact Us</h1>
+    <p class="text-xl">We're here to help. Get in touch with us!</p>
+  </div>
+</section>
+
+<section class="container mx-auto px-4 py-16">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+    <div>
+      <h2 class="text-3xl font-bold mb-6">Send Us a Message</h2>
+      
+      {{#if success}}
+      <div class="bg-green-100 border border-green-400 text-green-700 px-6 py-4 rounded-lg mb-6">
+        <i class="fas fa-check-circle mr-2"></i>
+        Message sent successfully! We'll get back to you soon.
+      </div>
+      {{/if}}
+      
+      {{#if error}}
+      <div class="bg-red-100 border border-red-400 text-red-700 px-6 py-4 rounded-lg mb-6">
+        <i class="fas fa-exclamation-circle mr-2"></i>
+        Something went wrong. Please try again.
+      </div>
+      {{/if}}
+      
+      <form action="/contact" method="POST" class="space-y-6">
+        <div>
+          <label class="block text-sm font-medium mb-2">Your Name *</label>
+          <input type="text" name="name" required class="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Enter your name">
+        </div>
+        
+        <div>
+          <label class="block text-sm font-medium mb-2">Email Address *</label>
+          <input type="email" name="email" required class="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="your@email.com">
+        </div>
+        
+        <div>
+          <label class="block text-sm font-medium mb-2">Phone Number *</label>
+          <input type="tel" name="phone" required pattern="[0-9]{10}" class="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="10-digit mobile number">
+        </div>
+        
+        <div>
+          <label class="block text-sm font-medium mb-2">Subject *</label>
+          <input type="text" name="subject" required class="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="What is this regarding?">
+        </div>
+        
+        <div>
+          <label class="block text-sm font-medium mb-2">Message *</label>
+          <textarea name="message" required rows="5" class="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Your message..."></textarea>
+        </div>
+        
+        <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition">
+          <i class="fas fa-paper-plane mr-2"></i>Send Message
+        </button>
+      </form>
+    </div>
+    
+    <div>
+      <h2 class="text-3xl font-bold mb-6">Contact Information</h2>
+      
+      <div class="space-y-6 mb-8">
+        <div class="flex items-start">
+          <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+            <i class="fas fa-map-marker-alt text-blue-600 text-xl"></i>
+          </div>
+          <div>
+            <h3 class="font-semibold mb-1">Address</h3>
+            <p class="text-gray-600">123 Main Street, Bangalore<br>Karnataka 560001, India</p>
+          </div>
+        </div>
+        
+        <div class="flex items-start">
+          <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+            <i class="fas fa-phone text-blue-600 text-xl"></i>
+          </div>
+          <div>
+            <h3 class="font-semibold mb-1">Phone</h3>
+            <p class="text-gray-600">+91 1234567890<br>+91 0987654321</p>
+          </div>
+        </div>
+        
+        <div class="flex items-start">
+          <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+            <i class="fas fa-envelope text-blue-600 text-xl"></i>
+          </div>
+          <div>
+            <h3 class="font-semibold mb-1">Email</h3>
+            <p class="text-gray-600">info@thanushreetravels.com<br>support@thanushreetravels.com</p>
+          </div>
+        </div>
+        
+        <div class="flex items-start">
+          <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+            <i class="fas fa-clock text-blue-600 text-xl"></i>
+          </div>
+          <div>
+            <h3 class="font-semibold mb-1">Working Hours</h3>
+            <p class="text-gray-600">24/7 Service Available<br>Customer Support: 9 AM - 9 PM</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="bg-blue-50 rounded-lg p-6">
+        <h3 class="font-semibold mb-4">Connect With Us</h3>
+        <div class="flex space-x-4">
+          <a href="#" class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center hover:bg-blue-700 transition">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="#" class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center hover:bg-blue-700 transition">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="#" class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center hover:bg-blue-700 transition">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="#" class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center hover:bg-blue-700 transition">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="#" class="w-12 h-12 bg-green-600 text-white rounded-full flex items-center justify-center hover:bg-green-700 transition">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+      
+      <div class="mt-8 rounded-lg overflow-hidden shadow-lg">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d248849.886539092!2d77.49085284235143!3d12.953945613752168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1670c9b44e6d%3A0xf8dfc3e8517e4fe0!2sBengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin" 
+          width="100%" 
+          height="300" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-blue-50 py-16">
+  <div class="container mx-auto px-4 text-center">
+    <h2 class="text-3xl font-bold mb-6">Frequently Asked Questions</h2>
+    <div class="max-w-3xl mx-auto text-left space-y-4">
+      <div class="bg-white p-6 rounded-lg shadow-md">
+        <h3 class="font-semibold mb-2">How do I book a cab?</h3>
+        <p class="text-gray-600">You can book through our website, call us directly, or send a WhatsApp message. We'll confirm your booking within minutes.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-md">
+        <h3 class="font-semibold mb-2">What are your payment options?</h3>
+        <p class="text-gray-600">We accept cash, UPI, credit/debit cards, and online bank transfers. Payment can be made after the trip or in advance.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-md">
+        <h3 class="font-semibold mb-2">Can I cancel or modify my booking?</h3>
+        <p class="text-gray-600">Yes, you can cancel or modify your booking. Please contact us at least 2 hours before the scheduled pickup time.</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-md">
+        <h3 class="font-semibold mb-2">Do you provide outstation services?</h3>
+        <p class="text-gray-600">Yes, we provide both one-way and round-trip outstation services to all major cities and tourist destinations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{/layout}}

@@ -1,0 +1,277 @@
+{{#> layout}}
+
+<section class="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-16">
+  <div class="container mx-auto px-4 text-center">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">Our Vehicle Fleet</h1>
+    <p class="text-xl">Choose from Our Wide Range of Well-Maintained Vehicles</p>
+  </div>
+</section>
+
+<section class="container mx-auto px-4 py-16">
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    {{#if vehicles}}
+      {{#each vehicles}}
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+        <div class="relative">
+          <img src="{{this.image}}" alt="{{this.name}}" class="w-full h-56 object-cover">
+          <div class="absolute top-4 right-4 bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-semibold">
+            {{this.category}}
+          </div>
+        </div>
+        <div class="p-6">
+          <h3 class="text-2xl font-bold mb-3">{{this.name}}</h3>
+          <p class="text-gray-600 mb-4">{{this.description}}</p>
+          
+          <div class="grid grid-cols-2 gap-4 mb-4">
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-users text-blue-600 mr-2"></i>
+              <span>{{this.seats}} Seats</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-suitcase text-blue-600 mr-2"></i>
+              <span>{{this.luggage}} Bags</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-snowflake text-blue-600 mr-2"></i>
+              <span>AC</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-gas-pump text-blue-600 mr-2"></i>
+              <span>{{this.fuelType}}</span>
+            </div>
+          </div>
+          
+          <div class="border-t pt-4 flex justify-between items-center">
+            <div>
+              <span class="text-gray-600 text-sm">Starting from</span>
+              <div class="text-2xl font-bold text-blue-600">₹{{this.pricePerKm}}/km</div>
+            </div>
+            <a href="/booking?vehicle={{this.id}}" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">
+              Book Now
+            </a>
+          </div>
+        </div>
+      </div>
+      {{/each}}
+    {{else}}
+      <!-- Sample vehicles when API is not available -->
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=500" alt="Sedan" class="w-full h-56 object-cover">
+          <div class="absolute top-4 right-4 bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Sedan</div>
+        </div>
+        <div class="p-6">
+          <h3 class="text-2xl font-bold mb-3">Swift Dzire / Etios</h3>
+          <p class="text-gray-600 mb-4">Comfortable sedan perfect for city rides and short trips</p>
+          <div class="grid grid-cols-2 gap-4 mb-4">
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-users text-blue-600 mr-2"></i><span>4 Seats</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-suitcase text-blue-600 mr-2"></i><span>2 Bags</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-snowflake text-blue-600 mr-2"></i><span>AC</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-gas-pump text-blue-600 mr-2"></i><span>Petrol/Diesel</span>
+            </div>
+          </div>
+          <div class="border-t pt-4 flex justify-between items-center">
+            <div>
+              <span class="text-gray-600 text-sm">Starting from</span>
+              <div class="text-2xl font-bold text-blue-600">₹12/km</div>
+            </div>
+            <a href="/booking" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=500" alt="SUV" class="w-full h-56 object-cover">
+          <div class="absolute top-4 right-4 bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-semibold">SUV</div>
+        </div>
+        <div class="p-6">
+          <h3 class="text-2xl font-bold mb-3">Innova / Ertiga</h3>
+          <p class="text-gray-600 mb-4">Spacious SUV ideal for family trips and group travel</p>
+          <div class="grid grid-cols-2 gap-4 mb-4">
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-users text-blue-600 mr-2"></i><span>6-7 Seats</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-suitcase text-blue-600 mr-2"></i><span>4 Bags</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-snowflake text-blue-600 mr-2"></i><span>AC</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-gas-pump text-blue-600 mr-2"></i><span>Diesel</span>
+            </div>
+          </div>
+          <div class="border-t pt-4 flex justify-between items-center">
+            <div>
+              <span class="text-gray-600 text-sm">Starting from</span>
+              <div class="text-2xl font-bold text-blue-600">₹16/km</div>
+            </div>
+            <a href="/booking" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=500" alt="Luxury" class="w-full h-56 object-cover">
+          <div class="absolute top-4 right-4 bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Luxury</div>
+        </div>
+        <div class="p-6">
+          <h3 class="text-2xl font-bold mb-3">Innova Crysta</h3>
+          <p class="text-gray-600 mb-4">Premium comfort for business and luxury travel</p>
+          <div class="grid grid-cols-2 gap-4 mb-4">
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-users text-blue-600 mr-2"></i><span>6-7 Seats</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-suitcase text-blue-600 mr-2"></i><span>5 Bags</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-snowflake text-blue-600 mr-2"></i><span>AC</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-gas-pump text-blue-600 mr-2"></i><span>Diesel</span>
+            </div>
+          </div>
+          <div class="border-t pt-4 flex justify-between items-center">
+            <div>
+              <span class="text-gray-600 text-sm">Starting from</span>
+              <div class="text-2xl font-bold text-blue-600">₹18/km</div>
+            </div>
+            <a href="/booking" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?w=500" alt="Tempo" class="w-full h-56 object-cover">
+          <div class="absolute top-4 right-4 bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Tempo</div>
+        </div>
+        <div class="p-6">
+          <h3 class="text-2xl font-bold mb-3">Tempo Traveller</h3>
+          <p class="text-gray-600 mb-4">Perfect for large groups and family gatherings</p>
+          <div class="grid grid-cols-2 gap-4 mb-4">
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-users text-blue-600 mr-2"></i><span>12-17 Seats</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-suitcase text-blue-600 mr-2"></i><span>8 Bags</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-snowflake text-blue-600 mr-2"></i><span>AC</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-gas-pump text-blue-600 mr-2"></i><span>Diesel</span>
+            </div>
+          </div>
+          <div class="border-t pt-4 flex justify-between items-center">
+            <div>
+              <span class="text-gray-600 text-sm">Starting from</span>
+              <div class="text-2xl font-bold text-blue-600">₹22/km</div>
+            </div>
+            <a href="/booking" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=500" alt="Bus" class="w-full h-56 object-cover">
+          <div class="absolute top-4 right-4 bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Bus</div>
+        </div>
+        <div class="p-6">
+          <h3 class="text-2xl font-bold mb-3">Mini Bus</h3>
+          <p class="text-gray-600 mb-4">Ideal for corporate events and large group tours</p>
+          <div class="grid grid-cols-2 gap-4 mb-4">
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-users text-blue-600 mr-2"></i><span>20-35 Seats</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-suitcase text-blue-600 mr-2"></i><span>15 Bags</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-snowflake text-blue-600 mr-2"></i><span>AC</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-gas-pump text-blue-600 mr-2"></i><span>Diesel</span>
+            </div>
+          </div>
+          <div class="border-t pt-4 flex justify-between items-center">
+            <div>
+              <span class="text-gray-600 text-sm">Starting from</span>
+              <div class="text-2xl font-bold text-blue-600">₹28/km</div>
+            </div>
+            <a href="/booking" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=500" alt="Luxury Sedan" class="w-full h-56 object-cover">
+          <div class="absolute top-4 right-4 bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Premium</div>
+        </div>
+        <div class="p-6">
+          <h3 class="text-2xl font-bold mb-3">Honda City / Verna</h3>
+          <p class="text-gray-600 mb-4">Premium sedan for executive travel</p>
+          <div class="grid grid-cols-2 gap-4 mb-4">
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-users text-blue-600 mr-2"></i><span>4 Seats</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-suitcase text-blue-600 mr-2"></i><span>3 Bags</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-snowflake text-blue-600 mr-2"></i><span>AC</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-gas-pump text-blue-600 mr-2"></i><span>Petrol/Diesel</span>
+            </div>
+          </div>
+          <div class="border-t pt-4 flex justify-between items-center">
+            <div>
+              <span class="text-gray-600 text-sm">Starting from</span>
+              <div class="text-2xl font-bold text-blue-600">₹14/km</div>
+            </div>
+            <a href="/booking" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">Book Now</a>
+          </div>
+        </div>
+      </div>
+    {{/if}}
+  </div>
+</section>
+
+<section class="bg-blue-50 py-16">
+  <div class="container mx-auto px-4 text-center">
+    <h2 class="text-3xl font-bold mb-6">All Vehicles Include</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
+      <div>
+        <i class="fas fa-shield-alt text-3xl text-blue-600 mb-2"></i>
+        <p class="font-semibold">Comprehensive Insurance</p>
+      </div>
+      <div>
+        <i class="fas fa-user-tie text-3xl text-blue-600 mb-2"></i>
+        <p class="font-semibold">Professional Driver</p>
+      </div>
+      <div>
+        <i class="fas fa-tools text-3xl text-blue-600 mb-2"></i>
+        <p class="font-semibold">Regular Maintenance</p>
+      </div>
+      <div>
+        <i class="fas fa-map-marked-alt text-3xl text-blue-600 mb-2"></i>
+        <p class="font-semibold">GPS Tracking</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{/layout}}

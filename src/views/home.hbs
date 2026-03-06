@@ -1,0 +1,208 @@
+{{#> layout}}
+
+<!-- Hero Section -->
+<section class="relative bg-gradient-to-r from-blue-600 to-blue-800 text-white py-20">
+  <div class="container mx-auto px-4">
+    <div class="max-w-3xl">
+      <h1 class="text-4xl md:text-6xl font-bold mb-4">Your Journey Begins Here</h1>
+      <p class="text-xl mb-8">Comfortable, Safe, and Reliable Travel Services</p>
+      <a href="/booking" class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition inline-block">
+        Book Your Ride Now
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Booking Form -->
+<section class="container mx-auto px-4 -mt-10 relative z-10">
+  <div class="bg-white rounded-lg shadow-xl p-6">
+    <form action="/booking" method="GET" class="grid grid-cols-1 md:grid-cols-5 gap-4">
+      <div>
+        <label class="block text-sm font-medium mb-2">Pickup Location</label>
+        <input type="text" name="pickup" placeholder="Enter pickup" class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-blue-500" required>
+      </div>
+      <div>
+        <label class="block text-sm font-medium mb-2">Drop Location</label>
+        <input type="text" name="drop" placeholder="Enter destination" class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-blue-500" required>
+      </div>
+      <div>
+        <label class="block text-sm font-medium mb-2">Date</label>
+        <input type="date" name="date" class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-blue-500" required>
+      </div>
+      <div>
+        <label class="block text-sm font-medium mb-2">Time</label>
+        <input type="time" name="time" class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-blue-500" required>
+      </div>
+      <div class="flex items-end">
+        <button type="submit" class="w-full bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">
+          Search Cabs
+        </button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section class="container mx-auto px-4 py-16">
+  <h2 class="text-3xl font-bold text-center mb-12">Our Services</h2>
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+    <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition text-center">
+      <i class="fas fa-plane-departure text-4xl text-blue-600 mb-4"></i>
+      <h3 class="text-xl font-semibold mb-2">Airport Transfer</h3>
+      <p class="text-gray-600">Reliable airport pickup and drop services</p>
+    </div>
+    <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition text-center">
+      <i class="fas fa-arrow-right text-4xl text-blue-600 mb-4"></i>
+      <h3 class="text-xl font-semibold mb-2">One-Way Taxi</h3>
+      <p class="text-gray-600">Affordable one-way cab services</p>
+    </div>
+    <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition text-center">
+      <i class="fas fa-sync-alt text-4xl text-blue-600 mb-4"></i>
+      <h3 class="text-xl font-semibold mb-2">Round Trip</h3>
+      <p class="text-gray-600">Convenient round trip packages</p>
+    </div>
+    <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition text-center">
+      <i class="fas fa-map-marked-alt text-4xl text-blue-600 mb-4"></i>
+      <h3 class="text-xl font-semibold mb-2">Tour Packages</h3>
+      <p class="text-gray-600">Customized tour packages</p>
+    </div>
+  </div>
+</section>
+
+<!-- Popular Destinations -->
+<section class="bg-gray-100 py-16">
+  <div class="container mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center mb-12">Popular Destinations</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="relative rounded-lg overflow-hidden shadow-lg group">
+        <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=500" alt="Mysore" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end">
+          <div class="p-6 text-white">
+            <h3 class="text-2xl font-bold">Mysore</h3>
+            <p>Palace City</p>
+          </div>
+        </div>
+      </div>
+      <div class="relative rounded-lg overflow-hidden shadow-lg group">
+        <img src="https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=500" alt="Coorg" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end">
+          <div class="p-6 text-white">
+            <h3 class="text-2xl font-bold">Coorg</h3>
+            <p>Scotland of India</p>
+          </div>
+        </div>
+      </div>
+      <div class="relative rounded-lg overflow-hidden shadow-lg group">
+        <img src="https://images.unsplash.com/photo-1609137144813-7d9921338f24?w=500" alt="Ooty" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end">
+          <div class="p-6 text-white">
+            <h3 class="text-2xl font-bold">Ooty</h3>
+            <p>Queen of Hills</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Vehicle Categories -->
+<section class="container mx-auto px-4 py-16">
+  <h2 class="text-3xl font-bold text-center mb-12">Our Fleet</h2>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    {{#each vehicles}}
+    <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition">
+      <img src="{{this.image}}" alt="{{this.name}}" class="w-full h-48 object-cover">
+      <div class="p-6">
+        <h3 class="text-xl font-semibold mb-2">{{this.name}}</h3>
+        <div class="flex justify-between items-center text-gray-600 mb-4">
+          <span><i class="fas fa-users mr-2"></i>{{this.seats}} Seats</span>
+          <span><i class="fas fa-suitcase mr-2"></i>{{this.luggage}} Bags</span>
+        </div>
+        <div class="flex justify-between items-center">
+          <span class="text-2xl font-bold text-blue-600">₹{{this.pricePerKm}}/km</span>
+          <a href="/booking" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition">Book</a>
+        </div>
+      </div>
+    </div>
+    {{/each}}
+  </div>
+  <div class="text-center mt-8">
+    <a href="/vehicles" class="text-blue-600 font-semibold hover:underline">View All Vehicles →</a>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="bg-blue-50 py-16">
+  <div class="container mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center mb-12">What Our Customers Say</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-lg shadow-md">
+        <div class="flex items-center mb-4">
+          <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold">R</div>
+          <div class="ml-4">
+            <h4 class="font-semibold">Rajesh Kumar</h4>
+            <div class="text-yellow-400">★★★★★</div>
+          </div>
+        </div>
+        <p class="text-gray-600">"Excellent service! The driver was punctual and the car was clean. Highly recommended."</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-md">
+        <div class="flex items-center mb-4">
+          <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold">P</div>
+          <div class="ml-4">
+            <h4 class="font-semibold">Priya Sharma</h4>
+            <div class="text-yellow-400">★★★★★</div>
+          </div>
+        </div>
+        <p class="text-gray-600">"Best travel experience. Professional drivers and comfortable vehicles. Will use again!"</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-md">
+        <div class="flex items-center mb-4">
+          <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold">A</div>
+          <div class="ml-4">
+            <h4 class="font-semibold">Arun Patel</h4>
+            <div class="text-yellow-400">★★★★★</div>
+          </div>
+        </div>
+        <p class="text-gray-600">"Great service at affordable prices. The booking process was smooth and easy."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="container mx-auto px-4 py-16">
+  <h2 class="text-3xl font-bold text-center mb-12">Why Choose Us</h2>
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+    <div class="text-center">
+      <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+        <i class="fas fa-shield-alt text-2xl text-blue-600"></i>
+      </div>
+      <h3 class="font-semibold mb-2">Safe & Secure</h3>
+      <p class="text-gray-600">Verified drivers and GPS tracking</p>
+    </div>
+    <div class="text-center">
+      <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+        <i class="fas fa-clock text-2xl text-blue-600"></i>
+      </div>
+      <h3 class="font-semibold mb-2">24/7 Available</h3>
+      <p class="text-gray-600">Round the clock service</p>
+    </div>
+    <div class="text-center">
+      <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+        <i class="fas fa-tag text-2xl text-blue-600"></i>
+      </div>
+      <h3 class="font-semibold mb-2">Best Prices</h3>
+      <p class="text-gray-600">Competitive and transparent pricing</p>
+    </div>
+    <div class="text-center">
+      <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+        <i class="fas fa-headset text-2xl text-blue-600"></i>
+      </div>
+      <h3 class="font-semibold mb-2">Customer Support</h3>
+      <p class="text-gray-600">Dedicated support team</p>
+    </div>
+  </div>
+</section>
+
+{{/layout}}

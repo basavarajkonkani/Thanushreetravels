@@ -1,0 +1,267 @@
+{{#> layout}}
+
+<section class="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-16">
+  <div class="container mx-auto px-4 text-center">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">Tour Packages</h1>
+    <p class="text-xl">Explore Amazing Destinations with Our Curated Packages</p>
+  </div>
+</section>
+
+<section class="container mx-auto px-4 py-16">
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    {{#if packages}}
+      {{#each packages}}
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+        <div class="relative">
+          <img src="{{this.image}}" alt="{{this.destination}}" class="w-full h-64 object-cover">
+          <div class="absolute top-4 left-4 bg-white px-3 py-1 rounded-full text-sm font-semibold text-blue-600">
+            {{this.duration}}
+          </div>
+        </div>
+        <div class="p-6">
+          <h3 class="text-2xl font-bold mb-2">{{this.destination}}</h3>
+          <p class="text-gray-600 mb-4">{{this.description}}</p>
+          
+          <div class="space-y-2 mb-4">
+            {{#each this.highlights}}
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-check-circle text-green-500 mr-2"></i>
+              <span>{{this}}</span>
+            </div>
+            {{/each}}
+          </div>
+          
+          <div class="border-t pt-4 flex justify-between items-center">
+            <div>
+              <span class="text-gray-600 text-sm">Starting from</span>
+              <div class="text-2xl font-bold text-blue-600">₹{{this.price}}</div>
+            </div>
+            <a href="/booking?package={{this.id}}" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">
+              Book Now
+            </a>
+          </div>
+        </div>
+      </div>
+      {{/each}}
+    {{else}}
+      <!-- Sample packages when API is not available -->
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=600" alt="Mysore" class="w-full h-64 object-cover">
+          <div class="absolute top-4 left-4 bg-white px-3 py-1 rounded-full text-sm font-semibold text-blue-600">2 Days / 1 Night</div>
+        </div>
+        <div class="p-6">
+          <h3 class="text-2xl font-bold mb-2">Mysore Palace Tour</h3>
+          <p class="text-gray-600 mb-4">Explore the royal heritage of Mysore with palace visits and local sightseeing</p>
+          <div class="space-y-2 mb-4">
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-check-circle text-green-500 mr-2"></i><span>Mysore Palace</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-check-circle text-green-500 mr-2"></i><span>Chamundi Hills</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-check-circle text-green-500 mr-2"></i><span>Brindavan Gardens</span>
+            </div>
+          </div>
+          <div class="border-t pt-4 flex justify-between items-center">
+            <div>
+              <span class="text-gray-600 text-sm">Starting from</span>
+              <div class="text-2xl font-bold text-blue-600">₹4,500</div>
+            </div>
+            <a href="/booking" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=600" alt="Coorg" class="w-full h-64 object-cover">
+          <div class="absolute top-4 left-4 bg-white px-3 py-1 rounded-full text-sm font-semibold text-blue-600">3 Days / 2 Nights</div>
+        </div>
+        <div class="p-6">
+          <h3 class="text-2xl font-bold mb-2">Coorg Coffee Land</h3>
+          <p class="text-gray-600 mb-4">Experience the beauty of Scotland of India with coffee plantations and waterfalls</p>
+          <div class="space-y-2 mb-4">
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-check-circle text-green-500 mr-2"></i><span>Abbey Falls</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-check-circle text-green-500 mr-2"></i><span>Coffee Plantations</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-check-circle text-green-500 mr-2"></i><span>Raja's Seat</span>
+            </div>
+          </div>
+          <div class="border-t pt-4 flex justify-between items-center">
+            <div>
+              <span class="text-gray-600 text-sm">Starting from</span>
+              <div class="text-2xl font-bold text-blue-600">₹7,200</div>
+            </div>
+            <a href="/booking" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1609137144813-7d9921338f24?w=600" alt="Ooty" class="w-full h-64 object-cover">
+          <div class="absolute top-4 left-4 bg-white px-3 py-1 rounded-full text-sm font-semibold text-blue-600">3 Days / 2 Nights</div>
+        </div>
+        <div class="p-6">
+          <h3 class="text-2xl font-bold mb-2">Ooty Hill Station</h3>
+          <p class="text-gray-600 mb-4">Discover the Queen of Hills with scenic views and pleasant weather</p>
+          <div class="space-y-2 mb-4">
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-check-circle text-green-500 mr-2"></i><span>Botanical Gardens</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-check-circle text-green-500 mr-2"></i><span>Ooty Lake</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-check-circle text-green-500 mr-2"></i><span>Doddabetta Peak</span>
+            </div>
+          </div>
+          <div class="border-t pt-4 flex justify-between items-center">
+            <div>
+              <span class="text-gray-600 text-sm">Starting from</span>
+              <div class="text-2xl font-bold text-blue-600">₹8,500</div>
+            </div>
+            <a href="/booking" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=600" alt="Goa" class="w-full h-64 object-cover">
+          <div class="absolute top-4 left-4 bg-white px-3 py-1 rounded-full text-sm font-semibold text-blue-600">4 Days / 3 Nights</div>
+        </div>
+        <div class="p-6">
+          <h3 class="text-2xl font-bold mb-2">Goa Beach Paradise</h3>
+          <p class="text-gray-600 mb-4">Relax on pristine beaches and enjoy the vibrant nightlife of Goa</p>
+          <div class="space-y-2 mb-4">
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-check-circle text-green-500 mr-2"></i><span>Beach Hopping</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-check-circle text-green-500 mr-2"></i><span>Water Sports</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-check-circle text-green-500 mr-2"></i><span>Fort Aguada</span>
+            </div>
+          </div>
+          <div class="border-t pt-4 flex justify-between items-center">
+            <div>
+              <span class="text-gray-600 text-sm">Starting from</span>
+              <div class="text-2xl font-bold text-blue-600">₹12,000</div>
+            </div>
+            <a href="/booking" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?w=600" alt="Hampi" class="w-full h-64 object-cover">
+          <div class="absolute top-4 left-4 bg-white px-3 py-1 rounded-full text-sm font-semibold text-blue-600">2 Days / 1 Night</div>
+        </div>
+        <div class="p-6">
+          <h3 class="text-2xl font-bold mb-2">Hampi Heritage Tour</h3>
+          <p class="text-gray-600 mb-4">Explore ancient ruins and UNESCO World Heritage sites</p>
+          <div class="space-y-2 mb-4">
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-check-circle text-green-500 mr-2"></i><span>Virupaksha Temple</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-check-circle text-green-500 mr-2"></i><span>Vittala Temple</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-check-circle text-green-500 mr-2"></i><span>Stone Chariot</span>
+            </div>
+          </div>
+          <div class="border-t pt-4 flex justify-between items-center">
+            <div>
+              <span class="text-gray-600 text-sm">Starting from</span>
+              <div class="text-2xl font-bold text-blue-600">₹5,500</div>
+            </div>
+            <a href="/booking" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-2xl transition duration-300">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=600" alt="Chikmagalur" class="w-full h-64 object-cover">
+          <div class="absolute top-4 left-4 bg-white px-3 py-1 rounded-full text-sm font-semibold text-blue-600">2 Days / 1 Night</div>
+        </div>
+        <div class="p-6">
+          <h3 class="text-2xl font-bold mb-2">Chikmagalur Coffee Trail</h3>
+          <p class="text-gray-600 mb-4">Scenic hills, coffee estates, and trekking adventures</p>
+          <div class="space-y-2 mb-4">
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-check-circle text-green-500 mr-2"></i><span>Mullayanagiri Peak</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-check-circle text-green-500 mr-2"></i><span>Coffee Plantations</span>
+            </div>
+            <div class="flex items-center text-gray-700">
+              <i class="fas fa-check-circle text-green-500 mr-2"></i><span>Hebbe Falls</span>
+            </div>
+          </div>
+          <div class="border-t pt-4 flex justify-between items-center">
+            <div>
+              <span class="text-gray-600 text-sm">Starting from</span>
+              <div class="text-2xl font-bold text-blue-600">₹6,000</div>
+            </div>
+            <a href="/booking" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">Book Now</a>
+          </div>
+        </div>
+      </div>
+    {{/if}}
+  </div>
+</section>
+
+<section class="bg-blue-50 py-16">
+  <div class="container mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center mb-12">Package Inclusions</h2>
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-6 max-w-5xl mx-auto">
+      <div class="bg-white p-6 rounded-lg shadow-md text-center">
+        <i class="fas fa-car text-3xl text-blue-600 mb-3"></i>
+        <h3 class="font-semibold mb-2">Transportation</h3>
+        <p class="text-gray-600 text-sm">Comfortable AC vehicle</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-md text-center">
+        <i class="fas fa-user-tie text-3xl text-blue-600 mb-3"></i>
+        <h3 class="font-semibold mb-2">Driver</h3>
+        <p class="text-gray-600 text-sm">Experienced driver</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-md text-center">
+        <i class="fas fa-gas-pump text-3xl text-blue-600 mb-3"></i>
+        <h3 class="font-semibold mb-2">Fuel</h3>
+        <p class="text-gray-600 text-sm">All fuel costs included</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow-md text-center">
+        <i class="fas fa-road text-3xl text-blue-600 mb-3"></i>
+        <h3 class="font-semibold mb-2">Tolls & Parking</h3>
+        <p class="text-gray-600 text-sm">All charges covered</p>
+      </div>
+    </div>
+    <p class="text-center text-gray-600 mt-8">
+      <i class="fas fa-info-circle mr-2"></i>
+      Accommodation and meals can be arranged on request
+    </p>
+  </div>
+</section>
+
+<section class="container mx-auto px-4 py-16">
+  <div class="bg-gradient-to-r from-blue-600 to-blue-800 text-white rounded-2xl p-12 text-center">
+    <h2 class="text-3xl font-bold mb-4">Custom Package Required?</h2>
+    <p class="text-xl mb-8">We can create a personalized itinerary based on your preferences</p>
+    <a href="/contact" class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition inline-block">
+      Contact Us
+    </a>
+  </div>
+</section>
+
+{{/layout}}
